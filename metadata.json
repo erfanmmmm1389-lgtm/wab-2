@@ -1,0 +1,6 @@
+{
+  "name": "NOVA | نُوا - فروشگاه آنلاین عطر و ادکلن لوکس",
+  "description": "فروشگاه آنلاین عطر و ادکلن‌های لوکس و نیش نُوا. کشف رایحه‌های اصیل مردانه، زنانه و یونیسکس با بسته‌بندی فاخر و ضمانت اصالت.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
